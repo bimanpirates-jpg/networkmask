@@ -1,5 +1,12 @@
 # What changed
 
+## 1.3.0, 27 December 2026
+
+- 90 days free instead of 30: every installed copy now works for 90 days without a license key, counted from the day it was first installed. Copies that already ran their first days get the longer time once they update.
+- A folder for backups: the Windows installer asks where to keep them, and you can change it on the Backups page. The configuration of each device is written there by month and day, and a copy of the whole database every day, so your backups survive if the computer's disk breaks. On Linux: `sudo networkmask backup-folder /mnt/disk/networkmask`.
+- The spider web is no longer drawn behind the pages all the time. A neon web now appears only where you click, then fades. It can be turned off under Design.
+- The web pages that ship are shorter and harder to read: their comments and layout are taken out at build time, while the readable source stays with the maker. The program's own code is machine code already.
+
 ## 1.2.2, 27 December 2026
 
 - The dashboard can be arranged: drag a box by its heading to another place, pull its right edge to change its width, hide it with the cross. "Boxes" brings hidden ones back or puts everything back as it was.

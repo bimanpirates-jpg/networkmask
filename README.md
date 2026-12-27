@@ -94,9 +94,9 @@ The devices, addresses and customers in these pictures are made up.
 
 Watching was tried on real MikroTik routers, and configuration on a MikroTik test router. The others were built from the makers' own MIBs and manuals and tested against simulated devices, so try them on one device first and tell us what you see.
 
-## 30 days free, then a license key
+## 90 days free, then a license key
 
-NetworkMask works for 30 days after it is installed, with everything in it. Then it asks for a license key and shows the code of your computer. Send that code to who gave you NetworkMask and you get a key back. Until you enter it, monitoring goes on and your data is kept. The day it first started is remembered on the computer, on Windows in your account under `HKCU\Software\NetworkMask`, also after it is removed.
+NetworkMask works for 90 days after it is installed, with everything in it. Then it asks for a license key and shows the code of your computer. Send that code to who gave you NetworkMask and you get a key back. Until you enter it, monitoring goes on and your data is kept. The day it first started is remembered on the computer, on Windows in your account under `HKCU\Software\NetworkMask`, also after it is removed.
 
 ## Updates
 
