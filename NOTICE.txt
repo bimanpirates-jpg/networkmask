@@ -1,0 +1,34 @@
+NetworkMask is its own program. These parts of it come from, or follow, the work of others:
+
+KusumaVision NMS (https://github.com/Masamune21-dev/KusumaVisionNMS)
+  The layout of the "Console" design, its dashboard and the FTTH pages (ONUs, ONU map, ODPs) follow it. No code, picture, name or logo was copied.
+
+  MIT License
+  Copyright (c) 2026 PT BERKAH MEDIA KUSUMA VISION (BMKV)
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
+
+xterm.js (terminal) and the Inter typeface: see the licence files beside them in src/networkmask/web.
+
+An installed NetworkMask also contains, unchanged:
+  Python (PSF License, LICENSE.txt in its folder "python"), PostgreSQL (PostgreSQL License, https://www.postgresql.org/about/licence/,
+  packed by pgserver), and the libraries in "site-packages". The licence of each library is in the folder beside it that ends in
+  ".dist-info". Among them are asyncssh (Eclipse Public License 2.0, source at https://github.com/ronf/asyncssh) and psycopg
+  (GNU LGPL 3, source at https://github.com/psycopg/psycopg). These two are ordinary files and may be replaced by another version.
+Compiled with Nuitka. The Windows installer was made with Inno Setup.

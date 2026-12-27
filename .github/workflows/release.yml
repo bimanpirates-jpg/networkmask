@@ -1,0 +1,44 @@
+# The maker pushes the finished files of a version to the branch "files". This compares them with the signed list and makes the release.
+name: Release
+on:
+  push:
+    branches: [files]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compare the files with the list
+        run: |
+          sha256sum -c SHA256SUMS
+          python3 - <<'END'
+          import hashlib, json
+          for f in json.load(open("release.json"))["files"].values():
+              data = open(f["name"], "rb").read()
+              assert len(data) == f["size"] and hashlib.sha256(data).hexdigest() == f["sha256"], f["name"]
+          END
+      - name: Make the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(python3 -c 'import json; print(json.load(open("release.json"))["version"])')
+          link="https://github.com/$GITHUB_REPOSITORY/releases/download/v$version"
+          {
+            echo "## Download"
+            echo
+            echo "1. **Windows 10 and 11:** [NetworkMask-Setup.exe]($link/NetworkMask-Setup.exe)"
+            echo "2. **Linux (Ubuntu, Debian):** \`curl -fsSL https://github.com/$GITHUB_REPOSITORY/releases/latest/download/install.sh | sudo bash\`"
+            echo
+            echo "The other files below are for the updater and the Linux installer. You do not need to download them."
+            echo
+            echo "## What is new"
+            echo
+            python3 -c 'import json; print(json.load(open("release.json"))["notes"])'
+          } > notes.txt
+          gh release create "v$version" "NetworkMask-Setup.exe#Windows: NetworkMask-Setup.exe" "install.sh#Linux: install.sh" "networkmask-linux-x64.tar.gz#For the installer and updates: networkmask-linux-x64.tar.gz" "networkmask-windows-x64.tar.gz#For updates: networkmask-windows-x64.tar.gz" "release.json#For updates: release.json" "release.json.sig#For updates: release.json.sig" --repo "$GITHUB_REPOSITORY" --target main --title "NetworkMask $version for Windows and Linux" --notes-file notes.txt --latest
+      - name: Take the branch away
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/files"
