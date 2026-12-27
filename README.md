@@ -52,10 +52,11 @@ The devices, addresses and customers in these pictures are made up.
 - Graphs from the last hour to a year, in groups of your own
 - Port monitoring: only the ports you choose, with your own names and groups
 - Network maps: drag devices and ports, links found through LLDP and CDP or drawn by hand
-- Network discovery: tells you when a device or port appears that was not there before
+- Network discovery: tells you when a device or port appears that was not there before, with the maker's name from its MAC (the list is built in, so it works offline)
 - Loop check, and an alert when a port comes close to its capacity
 - Alerts in three levels, on the page and to Telegram
 - Reports of up and down time and port use, as CSV or to print
+- Ping any address from this computer or from one of your MikroTik routers (answers, milliseconds, loss)
 
 **FTTH**
 
@@ -80,6 +81,7 @@ The devices, addresses and customers in these pictures are made up.
 
 - Admins, people who only look, and groups with their own menu options, to read or to change
 - Two-step sign-in, a list of addresses that may open the page, and an audit log
+- Open it to your local network from the Windows installer (a firewall rule, the address others use); the first admin is made on this computer only
 - Passwords of devices are kept encrypted
 - Light and dark, your own colours, and a dashboard you arrange yourself
 

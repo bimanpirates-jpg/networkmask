@@ -32,3 +32,8 @@ An installed NetworkMask also contains, unchanged:
   ".dist-info". Among them are asyncssh (Eclipse Public License 2.0, source at https://github.com/ronf/asyncssh) and psycopg
   (GNU LGPL 3, source at https://github.com/psycopg/psycopg). These two are ordinary files and may be replaced by another version.
 Compiled with Nuitka. The Windows installer was made with Inno Setup.
+
+The list of hardware makers (vendors/oui.csv) is the public MA-L registry of the
+IEEE Registration Authority (https://standards-oui.ieee.org/). It is used to show
+which company made a device from its MAC address, and can be refreshed on the
+Network discovery page.

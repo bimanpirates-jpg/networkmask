@@ -1,5 +1,12 @@
 # What changed
 
+## 1.4.0, 27 December 2026
+
+- Ping: a Ping button on every device, and a Ping page of its own. Ping any address from this computer, or from one of your MikroTik routers that has a login, and see the answers, the time in milliseconds and the loss at once. Nothing is changed on any device.
+- Maker names without the internet: the public IEEE list of who makes which hardware now ships inside NetworkMask, so a device's maker shows from its MAC address from the first minute, with nothing about your network sent out. The Network discovery page can still fetch a newer list.
+- Let your network in: the Windows installer can open NetworkMask to the other computers on your local network. It adds a Windows Firewall rule (Windows asks once) and shows the address they open. The first admin account is still made on this computer only, and the access list on the Security page decides who may come in. On Linux: `sudo networkmask allow 192.168.1.0/24`.
+- A device's subnets appear in IP management by themselves, within about half a minute of adding it, under the right section with the device's name. Names and notes you type are never overwritten.
+
 ## 1.3.0, 27 December 2026
 
 - 90 days free instead of 30: every installed copy now works for 90 days without a license key, counted from the day it was first installed. Copies that already ran their first days get the longer time once they update.
