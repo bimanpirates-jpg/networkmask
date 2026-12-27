@@ -1,5 +1,10 @@
 # What changed
 
+## 1.2.2, 27 December 2026
+
+- The dashboard can be arranged: drag a box by its heading to another place, pull its right edge to change its width, hide it with the cross. "Boxes" brings hidden ones back or puts everything back as it was.
+- Each person has an order of their own, kept with their account, so it is the same on every computer.
+
 ## 1.2.1, 27 December 2026
 
 - **Graphs look like those of Cacti**: In as a green area, Out as a blue line, with Current, Average, Maximum and Total under them.
