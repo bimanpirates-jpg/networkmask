@@ -1,5 +1,9 @@
 # What changed
 
+## 1.4.1, 29 December 2026
+
+- Adding a device to a map now lists the devices you already monitor, so you pick the ones to place from a search box with tick-boxes. A "Monitor a new device" button is there too, for a device that is not in NetworkMask yet.
+
 ## 1.4.0, 27 December 2026
 
 - Ping: a Ping button on every device, and a Ping page of its own. Ping any address from this computer, or from one of your MikroTik routers that has a login, and see the answers, the time in milliseconds and the loss at once. Nothing is changed on any device.
