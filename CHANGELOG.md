@@ -1,5 +1,10 @@
 # What changed
 
+## 1.4.2, 29 December 2026
+
+- Active PPPoE: a page of its own that shows every PPPoE user connected right now across the MikroTik routers that end PPPoE, with the live total and a search box. The page of such a router also shows its active-client count, which opens without a click.
+- A contact line at the bottom of every page: WhatsApp +8801721493367.
+
 ## 1.4.1, 29 December 2026
 
 - Adding a device to a map now lists the devices you already monitor, so you pick the ones to place from a search box with tick-boxes. A "Monitor a new device" button is there too, for a device that is not in NetworkMask yet.
